@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "_uni_starter_test_user_id",
+    "username": "uni-starter预置用户名",
+    "nickname": "测试用户昵称",
+    "avatar": "https://unicloud.dcloud.net.cn/assets/logo.dca09351.png",
+    "mobile": "18888888888",
+    "mobile_confirmed": 1
+  },
+  {
+    "_id": "tinghua_admin_id",
+    "username": "tinghua",
+    "nickname": "管理员",
+    "password": "ace3ff286c9cb05e2058565836a1d9613d55e292",
+    "role": ["admin"],
+    "status": 0,
+    "dcloud_appid": [],
+    "register_date": 1738319400000,
+    "register_ip": "127.0.0.1"
+  }
+]
